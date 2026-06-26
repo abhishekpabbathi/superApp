@@ -1,0 +1,357 @@
+.master-dashboard {
+  min-height: 100vh;
+  width: 100%;
+  background: #000;
+  color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 46px;
+  box-sizing: border-box;
+  overflow: auto;
+}
+
+.master-grid {
+  width: min(1080px, 100%);
+  display: grid;
+  grid-template-columns: 334px 311px 306px;
+  grid-template-rows: 205px 118px 220px 34px;
+  column-gap: 45px;
+  row-gap: 25px;
+  align-items: stretch;
+}
+
+.master-profile {
+  grid-column: 1;
+  grid-row: 1;
+  background: #5b43e8;
+  border-radius: 10px;
+  padding: 16px 19px;
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  overflow: hidden;
+}
+
+.master-avatar {
+  width: 92px;
+  height: 174px;
+  border-radius: 50px;
+  border: 3px solid #fff;
+  background: #fff;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.master-profile-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.master-profile-info p {
+  margin: 0 0 5px;
+  font-size: 14px;
+  line-height: 1.2;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.master-profile-info h1 {
+  margin: 0 0 28px;
+  font-size: 26px;
+  line-height: 1;
+}
+
+.master-chips {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 9px 8px;
+}
+
+.master-chips span {
+  background: #9d91f5;
+  border-radius: 15px;
+  padding: 6px 8px;
+  font-size: 10px;
+  text-align: center;
+}
+
+.master-weather {
+  grid-column: 1;
+  grid-row: 2;
+  background: #10174a;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.master-weather-top {
+  height: 35px;
+  background: #f23cd7;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+}
+
+.master-weather-top strong {
+  font-size: 23px;
+  font-weight: 800;
+}
+
+.master-weather-bottom {
+  height: 83px;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  align-items: center;
+  text-align: center;
+}
+
+.master-weather-bottom > div {
+  height: 55px;
+  display: grid;
+  place-content: center;
+}
+
+.master-weather-middle {
+  border-left: 1.5px solid rgba(255,255,255,.55);
+  border-right: 1.5px solid rgba(255,255,255,.55);
+}
+
+.master-weather-icon {
+  font-size: 31px;
+  line-height: 1;
+}
+
+.master-weather-bottom h2 {
+  margin: 0;
+  font-size: 31px;
+  font-weight: 400;
+}
+
+.master-weather-bottom p {
+  margin: 1px 0;
+  font-size: 10px;
+  line-height: 1.25;
+}
+
+.master-notes {
+  grid-column: 2;
+  grid-row: 1 / span 2;
+  background: #f4cb58;
+  color: #000;
+  border-radius: 10px;
+  padding: 24px 30px;
+  overflow: hidden;
+}
+
+.master-notes h2 {
+  margin: 0 0 24px;
+  font-size: 25px;
+  font-weight: 800;
+}
+
+.master-notes textarea {
+  width: 100%;
+  height: 210px;
+  border: 0;
+  outline: 0;
+  resize: none;
+  background: transparent;
+  color: #000;
+  font-size: 14px;
+  line-height: 1.55;
+  overflow-y: auto;
+}
+
+.master-news-area {
+  grid-column: 3;
+  grid-row: 1 / span 4;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.master-news {
+  height: 584px;
+  background: #fff;
+  color: #111;
+  border-radius: 10px;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+
+.master-news-image {
+  height: 258px;
+  background:
+    linear-gradient(to bottom, transparent 55%, rgba(0,0,0,.85)),
+    url("https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=900&q=80") center/cover;
+  display: flex;
+  align-items: flex-end;
+}
+
+.master-news-overlay {
+  width: 100%;
+  padding: 20px 18px;
+  background: rgba(0,0,0,.38);
+}
+
+.master-news-overlay h2 {
+  margin: 0;
+  color: #fff;
+  font-size: 23px;
+  line-height: 1.15;
+}
+
+.master-news-text {
+  margin: 0;
+  height: 326px;
+  padding: 18px 26px;
+  color: #111;
+  font-size: 12px;
+  line-height: 1.78;
+  text-align: justify;
+  overflow: hidden;
+}
+
+.master-browse {
+  align-self: flex-end;
+  width: 112px;
+  height: 32px;
+  margin-top: 18px;
+  border: 0;
+  border-radius: 19px;
+  background: #159b0e;
+  color: #fff;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.master-timer {
+  grid-column: 1 / span 2;
+  grid-row: 3;
+  background: #202553;
+  border-radius: 10px;
+  padding: 15px 34px;
+  display: grid;
+  grid-template-columns: 172px 76px 12px 76px 12px 76px;
+  grid-template-rows: 28px 34px 42px 28px 30px;
+  column-gap: 22px;
+  align-items: center;
+  overflow: hidden;
+}
+
+.master-ring {
+  grid-column: 1;
+  grid-row: 1 / span 5;
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;
+  background: conic-gradient(#ff6878 78%, #171c43 0);
+  display: grid;
+  place-items: center;
+  box-shadow: 0 0 18px rgba(0,0,0,.45);
+}
+
+.master-ring-inner {
+  width: 128px;
+  height: 128px;
+  border-radius: 50%;
+  background: #202553;
+  display: grid;
+  place-items: center;
+  font-size: 25px;
+  font-weight: 700;
+}
+
+.master-control {
+  display: grid;
+  grid-template-rows: 26px 24px 42px 24px;
+  justify-items: center;
+  align-items: center;
+}
+
+.master-control span {
+  color: #aaa;
+  font-size: 17px;
+}
+
+.master-control button {
+  width: 22px;
+  height: 22px;
+  border: 0;
+  background: transparent;
+  color: #aaa;
+  font-size: 22px;
+  line-height: 1;
+  padding: 0;
+}
+
+.master-control strong {
+  color: #fff;
+  font-size: 34px;
+  font-weight: 300;
+}
+
+.master-colon {
+  color: #fff;
+  font-size: 30px;
+  font-weight: 300;
+  align-self: center;
+  justify-self: center;
+  transform: translateY(22px);
+}
+
+.master-start {
+  grid-column: 2 / span 5;
+  grid-row: 5;
+  height: 30px;
+  border: 0;
+  border-radius: 15px;
+  background: #ff6677;
+  color: #fff;
+  font-size: 20px;
+}
+
+@media (max-width: 1120px) {
+  .master-dashboard {
+    align-items: flex-start;
+    padding: 20px;
+  }
+
+  .master-grid {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .master-profile,
+  .master-weather,
+  .master-notes,
+  .master-news-area,
+  .master-timer {
+    width: 100%;
+  }
+
+  .master-news {
+    height: auto;
+  }
+
+  .master-timer {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto;
+    gap: 15px;
+  }
+
+  .master-ring {
+    grid-column: auto;
+    grid-row: auto;
+    margin: auto;
+  }
+
+  .master-control,
+  .master-colon,
+  .master-start {
+    grid-column: auto;
+    grid-row: auto;
+  }
+}

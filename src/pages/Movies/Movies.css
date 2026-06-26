@@ -1,0 +1,280 @@
+.super-movies-page {
+  width: 100vw;
+  min-height: 100vh;
+  overflow-y: auto;
+  overflow-x: hidden;
+  background:
+    radial-gradient(circle at center, rgba(255,255,255,0.055), transparent 48%),
+    #060606;
+  color: #fff;
+  padding: 12px 42px 34px;
+  box-sizing: border-box;
+}
+
+.super-movies-header {
+  height: 54px;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+}
+
+.super-movies-header h1 {
+  margin: 0;
+  color: #72db73;
+  font-family: "Short Stack", cursive;
+  font-size: 26px;
+  font-weight: 400;
+  line-height: 1;
+}
+
+.super-movies-header img {
+  width: 54px;
+  height: 54px;
+  border-radius: 50%;
+  object-fit: cover;
+  background: #fff;
+  border: 2px solid #7d5cff;
+}
+
+.super-movies-body {
+  width: 100%;
+  min-height: calc(100vh - 78px);
+  padding-bottom: 40px;
+  overflow: visible;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.super-movies-body h2 {
+  margin: 0 0 19px;
+  font-size: 18px;
+  line-height: 1;
+  font-weight: 800;
+  color: #fff;
+}
+
+.super-section {
+  margin-bottom: 18px;
+}
+
+.super-section h3 {
+  margin: 0 0 15px;
+  color: #858585;
+  font-size: 20px;
+  line-height: 1;
+  font-weight: 700;
+}
+
+.super-movie-row {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  column-gap: 34px;
+}
+
+.super-movie-card {
+  height: 108px;
+  border: 0;
+  border-radius: 5px;
+  padding: 0;
+  overflow: hidden;
+  background: #111;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, outline 0.2s ease;
+}
+
+.super-movie-card img {
+  width:100%;
+  height:100%;
+  display:block;
+  object-fit:fill;
+  object-position:center;
+  border-radius:6px;
+}
+
+.super-movie-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 30px rgba(0,0,0,0.45);
+}
+
+.super-movie-card:focus {
+  outline: 3px solid #00d76a;
+  outline-offset: 0;
+}
+
+/* Modal */
+.super-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.82);
+  display: grid;
+  place-items: center;
+  z-index: 100;
+  padding: 24px;
+}
+
+.super-modal {
+  position: relative;
+  width: min(760px, 94vw);
+  background: #121212;
+  border-radius: 16px;
+  padding: 24px;
+  display: grid;
+  grid-template-columns: 320px 1fr;
+  gap: 24px;
+  box-shadow: 0 30px 80px rgba(0,0,0,0.7);
+}
+
+.super-modal img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.super-modal h2 {
+  margin: 0 0 12px;
+  font-size: 30px;
+}
+
+.super-modal p {
+  color: #ddd;
+  line-height: 1.6;
+}
+
+.super-modal-close {
+  position: absolute;
+  top: 10px;
+  right: 12px;
+  width: 36px;
+  height: 36px;
+  border: 0;
+  border-radius: 50%;
+  background: #ff3b3b;
+  color: #fff;
+  font-size: 26px;
+  line-height: 1;
+}
+
+@media (max-width: 900px) {
+  .super-movies-page {
+    height: auto;
+    min-height: 100vh;
+    overflow: auto;
+    padding: 20px;
+  }
+
+  .super-movies-body {
+    height: auto;
+  }
+
+  .super-movie-row {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+  }
+
+  .super-section {
+    margin-bottom: 24px;
+  }
+
+  .super-movie-card {
+    height: 135px;
+  }
+
+  .super-modal {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 520px) {
+  .super-movie-row {
+    grid-template-columns: 1fr;
+  }
+
+  .super-movie-card {
+    height: 165px;
+  }
+}
+
+/* ===== NETFLIX STYLE MOVIE GRID FIX ===== */
+
+.super-section{
+  margin-bottom:20px;
+}
+
+.super-section h3{
+  margin:0 0 12px;
+  font-size:20px;
+  color:#8d8d8d;
+}
+
+.super-movie-row{
+  display:grid;
+  grid-template-columns:repeat(4,minmax(0,1fr));
+  gap:16px;
+}
+
+.super-movie-card{
+  width:100%;
+  height:110px;
+  border-radius:8px;
+  overflow:hidden;
+  background:#151515;
+  border:none;
+  transition:transform .18s ease, box-shadow .18s ease;
+}
+
+.super-movie-card img{
+  width:100%;
+  height:100%;
+  object-fit:fill;
+  display:block;
+}
+
+.super-movie-card:hover{
+  transform:scale(1.04);
+  box-shadow:0 10px 24px rgba(0,0,0,.45);
+  z-index:2;
+}
+
+@media (max-width:900px){
+  .super-movie-row{
+    grid-template-columns:repeat(2,1fr);
+    gap:14px;
+  }
+}
+
+
+/* ===== MOVIE CARD FINAL FIX ===== */
+
+.super-movie-row{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:18px;
+}
+
+.super-movie-card{
+  position:relative;
+  width:100%;
+  height:110px;
+  overflow:hidden;
+  border:none;
+  border-radius:8px;
+  background:#111;
+  cursor:pointer;
+  transition:all .25s ease;
+}
+
+.super-movie-card img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  object-position:center center;
+  display:block;
+}
+
+.super-movie-card:hover{
+  transform:scale(1.03);
+  box-shadow:0 10px 25px rgba(0,0,0,.45);
+  z-index:5;
+}
+
